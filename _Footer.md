@@ -1,1 +1,1 @@
-\\toshiba.local\adsf\TST-sy1-1\SEIBAN_ITKAI1\20200117_［SEL］予測システム\99.その他\kissco
+\\toshiba.local\adsf\TST-sy1-1\SEIBAN_ITKAI1\20180710_蓄電池PCL制御\99.RDC気象\kissco\Phase2
